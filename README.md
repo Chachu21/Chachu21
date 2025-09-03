@@ -1,4 +1,4 @@
-# Hi there, I'm Chachu21 👋
+# Hi there, I'm Chalachew Tsegaye 👋
 
 ## 🚀 Full-Stack Developer
 
