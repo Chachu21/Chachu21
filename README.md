@@ -27,9 +27,22 @@ Passionate about building scalable web applications and creating seamless user e
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Chachu21&show_icons=true&theme=dark&hide_border=true)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Chachu21&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chachu21&layout=compact&theme=dark&hide_border=true&count_private=true" alt="Top Languages" />
+</div>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Chachu21&layout=compact&theme=dark&hide_border=true)
+### 🔥 GitHub Streak
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Chachu21&theme=dark&hide_border=true)
+
+## 🕒 Recent Activity
+<!--START_SECTION:activity-->
+*Recently active in the community*
+<!--END_SECTION:activity-->
+
+## 👁️ Profile Views
+![Views](https://komarev.com/ghpvc/?username=Chachu21&color=blue&style=flat-square)
+
 
 ## 🔥 Current Focus
 
