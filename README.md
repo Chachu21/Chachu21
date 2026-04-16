@@ -28,7 +28,7 @@ Passionate about building scalable web applications and creating seamless user e
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Chachu21&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Chachu21&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chachu21&layout=compact&theme=dark&hide_border=true&count_private=true" alt="Top Languages" />
 </div>
 
